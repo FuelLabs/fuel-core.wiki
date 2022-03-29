@@ -9,10 +9,10 @@ Main complex structures used as communication data between modules.
 
 # Modules
 
-List of modules and table of channels that every modules implement and on other hand needs to function:
+List of modules and table of channels that every module implements and on other hand needs to function:
 
 Modules are:
-* p2p channels
+* p2p
 * BlockImporter
 * Sync
 * Relayer
