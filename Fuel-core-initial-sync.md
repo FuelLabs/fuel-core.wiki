@@ -1,5 +1,3 @@
-# Fuel core initial sync
-
 With PoS and separate validator staking done on Ethereum, we can remove validator consensus votes from history and use only the highest block as a sync point for the initial synchronization of the node. This means that our syncing and chain building starts from the highest blocks and goes down to the genesis block (or highest known block).
 
 An illustrative example of initial syncing
