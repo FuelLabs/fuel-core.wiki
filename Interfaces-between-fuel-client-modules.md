@@ -37,18 +37,22 @@ pub enum BlockBroadcast {
     NewBlock(FuelBlock)
 }
 
-pub enum P2PMpsc {
+/// Requests made to p2p service from other modules
+pub enum P2pRequestEvent {
     RequestBlock {
-        // it can be height or hash or range or list
         height: BlockHeight,
-        response: oneshot<SealedFuelBlock>
-    }
+        response: oneshot::Sender<SealedFuelBlock>,
+    },
     BroadcastNewTransaction {
-        tx: Arc<Transaction>,
-    }
+        transaction: Arc<Transaction>,
+    },
     BroadcastNewBlock {
         block: Arc<FuelBlock>,
-    }
+    },
+    BroadcastConsensusVote {
+        vote: Arc<ConsensusVote>,
+    },
+    Stop,
 }
 
 ```
